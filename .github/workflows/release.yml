@@ -1,10 +1,5 @@
 name: Release
-on:
-  push:
-    tags:
-      - 'v*'
-  workflow_dispatch: []
-
+on: workflow_dispatch
 jobs:
   build-macos:
     runs-on: macos-11
